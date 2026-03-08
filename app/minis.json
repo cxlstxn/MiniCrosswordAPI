@@ -1,0 +1,118 @@
+{
+    "crosswords": [
+      {
+        "title": "Mini Crossword 1",
+        "size": 5,
+        "across": [
+          {
+            "number": 1,
+            "clue": "Opposite of cold",
+            "answer": "HOT"
+          },
+          {
+            "number": 3,
+            "clue": "Precipitation in winter",
+            "answer": "SNOW"
+          },
+          {
+            "number": 5,
+            "clue": "Not off",
+            "answer": "ON"
+          }
+        ],
+        "down": [
+          {
+            "number": 1,
+            "clue": "Consume food",
+            "answer": "EAT"
+          },
+          {
+            "number": 2,
+            "clue": "Color of the sky",
+            "answer": "BLUE"
+          },
+          {
+            "number": 4,
+            "clue": "A male deer",
+            "answer": "BUCK"
+          }
+        ]
+      },
+      {
+        "title": "Mini Crossword 2",
+        "size": 5,
+        "across": [
+          {
+            "number": 1,
+            "clue": "Largest ocean",
+            "answer": "PACIFIC"
+          },
+          {
+            "number": 3,
+            "clue": "Feline pet",
+            "answer": "CAT"
+          },
+          {
+            "number": 5,
+            "clue": "Opposite of yes",
+            "answer": "NO"
+          }
+        ],
+        "down": [
+          {
+            "number": 1,
+            "clue": "To run quickly",
+            "answer": "RUSH"
+          },
+          {
+            "number": 2,
+            "clue": "Not slow",
+            "answer": "FAST"
+          },
+          {
+            "number": 4,
+            "clue": "Round fruit sometimes red",
+            "answer": "APPLE"
+          }
+        ]
+      },
+      {
+        "title": "Mini Crossword 3",
+        "size": 5,
+        "across": [
+          {
+            "number": 1,
+            "clue": "Begin or start",
+            "answer": "GO"
+          },
+          {
+            "number": 3,
+            "clue": "Frozen water",
+            "answer": "ICE"
+          },
+          {
+            "number": 5,
+            "clue": "Opposite of out",
+            "answer": "IN"
+          }
+        ],
+        "down": [
+          {
+            "number": 1,
+            "clue": "Past tense of eat",
+            "answer": "ATE"
+          },
+          {
+            "number": 2,
+            "clue": "Not high",
+            "answer": "LOW"
+          },
+          {
+            "number": 4,
+            "clue": "Yellow fruit",
+            "answer": "BANANA"
+          }
+        ]
+      }
+    ]
+  }
